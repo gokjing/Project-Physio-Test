@@ -1,0 +1,44 @@
+# Supabase / Firebase config — never commit real keys
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+
+# Next.js build output
+.next/
+.next-*/
+.next-preview/
+.next-ui-preview/
+.next-calendar-preview/
+.next-login-preview/
+out/
+
+# Node
+node_modules/
+npm-debug.log*
+*.tsbuildinfo
+
+# Vite (legacy)
+dist/
+
+# Local data and generated logs
+source_data/
+*.log
+__pycache__/
+.npm-cache/
+.codex-npm-cache/
+.codex/
+.codex-*/
+.agent/
+.gitdata/
+scratch/
+supabase/.temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.vercel
+.vercel-home*/
+.env*

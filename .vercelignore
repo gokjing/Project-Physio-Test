@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.npm-cache
+.codex
+.codex-*
+.vercel-home*
+.vercel-cache*
+.next
+.next-*
+node_modules
+scratch
+*.log
+review-*.log
+review-*.err.log

@@ -1,0 +1,36 @@
+{
+  "name": "clinic-performance-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5180",
+    "build": "next build",
+    "backfill:patient-acquired": "node scripts/backfill_patient_acquired_at.mjs",
+    "start": "next start --hostname 127.0.0.1 --port 5180"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.10.3",
+    "@supabase/supabase-js": "^2.106.0",
+    "@types/papaparse": "^5.5.2",
+    "chart.js": "^4.4.9",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.468.0",
+    "next": "^14.2.35",
+    "papaparse": "^5.5.3",
+    "pg": "^8.21.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "19.2.15",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^6.0.3"
+  }
+}
