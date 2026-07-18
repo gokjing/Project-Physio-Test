@@ -38,6 +38,11 @@ type UploadResult = {
   row_count: number;
 };
 
+type ImportLocation = {
+  id: string;
+  name: string;
+};
+
 type PreviewRow = Record<string, unknown> & {
   id?: string;
   is_valid?: boolean;
@@ -103,7 +108,6 @@ export default function ImportWorkspace() {
           <h1 className="mt-1 text-2xl font-black text-brand-blackberry">Add Documents</h1>
         </div>
         <UploadPanel
-          isSuperAdmin={session.data?.user.role === 'super_admin'}
           onUploaded={result => {
             setUploaded(result);
             setSelectedId(result.import_log_id);
@@ -148,12 +152,11 @@ export default function ImportWorkspace() {
 }
 
 function UploadPanel({
-  isSuperAdmin,
   onUploaded,
 }: {
-  isSuperAdmin: boolean;
   onUploaded: (result: UploadResult) => void;
 }) {
+  const locations = useResource<{ locations: ImportLocation[] }>('/api/clinics/locations?light=true');
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
 
@@ -178,7 +181,18 @@ function UploadPanel({
   }
 
   return (
-    <form className="grid gap-2 sm:grid-cols-[minmax(240px,1fr)_auto]" onSubmit={submit}>
+    <form className="grid gap-2 sm:grid-cols-[minmax(200px,0.8fr)_minmax(240px,1fr)_auto]" onSubmit={submit}>
+      <label className="field-label min-w-0">
+        Clinic
+        <select className="field" disabled={busy || locations.loading} name="location_id" required defaultValue="">
+          <option disabled value="">
+            {locations.loading ? 'Loading clinics...' : 'Choose a clinic'}
+          </option>
+          {(locations.data?.locations || []).map(location => (
+            <option key={location.id} value={location.id}>{location.name}</option>
+          ))}
+        </select>
+      </label>
       <label className="field-label min-w-0">
         File Upload
         <input className="field normal-case file:mr-3 file:border-0 file:bg-transparent file:font-black" name="file" required type="file" />
@@ -187,7 +201,8 @@ function UploadPanel({
         <FileUp className="h-4 w-4" />
         {busy ? 'Uploading...' : 'Upload'}
       </button>
-      {message ? <p className="text-sm font-bold text-clinic-red sm:col-span-2">{message}</p> : null}
+      {locations.error ? <p className="text-sm font-bold text-clinic-red sm:col-span-3">{locations.error.message}</p> : null}
+      {message ? <p className="text-sm font-bold text-clinic-red sm:col-span-3">{message}</p> : null}
     </form>
   );
 }
