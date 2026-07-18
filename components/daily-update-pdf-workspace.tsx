@@ -571,7 +571,7 @@ function MtdFilters({
 function ReportHeader({ subtitle, title }: { subtitle: string; title: string }) {
   return (
     <div className="mb-5">
-      <p className="text-xs font-black uppercase text-brand-primary">Prime Motion</p>
+      <p className="text-xs font-black uppercase text-brand-primary">Physio &amp; Rehab Center</p>
       <h2 className="text-2xl font-black text-brand-blackberry">{title}</h2>
       <p className="text-sm font-bold text-slate-500">{subtitle}</p>
     </div>

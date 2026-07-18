@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import '../styles/globals.css';
 
 export const metadata: Metadata = {
-  title: 'Prime Motion Dashboard',
-  description: 'Prime Motion analytics and CRM workspace.',
+  title: 'Physio & Rehab Center Dashboard',
+  description: 'Physio & Rehab Center analytics and CRM workspace.',
 };
 
 export default function RootLayout({

@@ -33,7 +33,7 @@ export default function ForgotPasswordPage() {
       <div className="mx-auto grid min-h-screen w-full max-w-[520px] items-center px-4 py-6 sm:px-6">
         <section className="surface-panel w-full overflow-hidden">
           <div className="border-b border-brand-border bg-brand-surface px-5 py-4 sm:px-6">
-            <p className="text-xs font-black uppercase text-brand-primary">Prime Motion</p>
+            <p className="text-xs font-black uppercase text-brand-primary">Physio &amp; Rehab Center</p>
             <h1 className="mt-1 text-xl font-black text-brand-blackberry">Reset password</h1>
           </div>
 

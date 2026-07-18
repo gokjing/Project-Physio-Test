@@ -1,6 +1,6 @@
-# Prime Motion Web Dashboard
+# Physio & Rehab Center Web Dashboard
 
-Next.js dashboard for Prime Motion clinic analytics, CRM workflows, ERP import operations, documents, clinics, and admin tools.
+Next.js dashboard for Physio & Rehab Center clinic analytics, CRM workflows, ERP import operations, documents, clinics, and admin tools.
 
 ## Local Setup
 

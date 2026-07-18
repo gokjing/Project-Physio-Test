@@ -149,7 +149,7 @@ export default function DashboardShell({ children }: { children: React.ReactNode
     const adminActive = adminItems.find(item => pathname === item.href);
     if (adminActive) return { parent: adminActive.parent, title: adminActive.label };
 
-    return { parent: 'Prime Motion', title: 'Workspace' };
+    return { parent: 'Physio & Rehab Center', title: 'Workspace' };
   }, [pathname]);
 
   return (
@@ -161,7 +161,7 @@ export default function DashboardShell({ children }: { children: React.ReactNode
       >
         <div className="flex items-start justify-between gap-3">
           <Link
-            aria-label="Prime Motion Workspace"
+            aria-label="Physio & Rehab Center Workspace"
             href="/performance/overview"
             className={`group relative flex min-w-0 flex-1 items-center gap-2 ${isSidebarCollapsed ? 'lg:justify-center' : ''}`}
           >
@@ -169,12 +169,12 @@ export default function DashboardShell({ children }: { children: React.ReactNode
               <BriefcaseBusiness className="h-5 w-5" />
             </span>
             <span className={`grid min-w-0 flex-1 ${isSidebarCollapsed ? 'lg:hidden' : ''}`}>
-              <span className="block whitespace-nowrap text-xs font-black uppercase text-brand-pool">Prime Motion</span>
+              <span className="block whitespace-nowrap text-xs font-black uppercase text-brand-pool">Physio &amp; Rehab Center</span>
               <span className="block whitespace-nowrap text-sm font-black">Workspace</span>
             </span>
             {isSidebarCollapsed && (
               <span className="pointer-events-none fixed left-[84px] z-50 ml-3 opacity-0 scale-95 translate-x-[-10px] group-hover:translate-x-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-150 rounded-lg bg-brand-primary border border-white/10 px-3 py-1.5 text-xs font-black text-white shadow-soft whitespace-nowrap">
-                Prime Motion Workspace
+                Physio &amp; Rehab Center Workspace
               </span>
             )}
           </Link>

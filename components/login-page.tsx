@@ -50,7 +50,7 @@ export default function LoginPage({ requestedPath }: { requestedPath?: string })
               <BriefcaseBusiness className="h-5 w-5" />
             </span>
             <div className="min-w-0">
-              <p className="text-xs font-black uppercase text-brand-pool">Prime Motion</p>
+              <p className="text-xs font-black uppercase text-brand-pool">Physio &amp; Rehab Center</p>
               <h1 className="truncate text-lg font-black">Workspace</h1>
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function LoginPage({ requestedPath }: { requestedPath?: string })
                 <BriefcaseBusiness className="h-5 w-5" />
               </span>
               <div className="min-w-0">
-                <p className="text-xs font-black uppercase text-brand-primary">Prime Motion</p>
+                <p className="text-xs font-black uppercase text-brand-primary">Physio &amp; Rehab Center</p>
                 <h2 className="truncate text-xl font-black text-brand-blackberry">Sign in</h2>
               </div>
             </div>

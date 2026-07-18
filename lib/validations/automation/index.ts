@@ -32,7 +32,7 @@ export const AutomationSettingsSchema = z.object({
   erp_password: z.string().or(z.literal('')).nullable().optional(),
   send_success_email: z.coerce.boolean().default(true),
   send_failure_email: z.coerce.boolean().default(true),
-  email_subject_prefix: z.string().min(1).default('[Prime Motion ERP Import]'),
+  email_subject_prefix: z.string().min(1).default('[Physio & Rehab Center ERP Import]'),
   files: z.array(AutomationFileConfigSchema).min(1),
   recipients: z.array(AutomationRecipientSchema).default([]),
 });
